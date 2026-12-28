@@ -1,6 +1,6 @@
 cask "diffy" do
-  version "0.17.0"
-  sha256 "096011e22862a25cecfe9f818f99ae24a3c5c28970bbf391c11b8df59be075e9"
+  version "0.18.0"
+  sha256 "42b4834b3799abd7871d9078c47bb1d381f42a7aa074183288230d33b9406d8f"
 
   url "https://github.com/tiliakoos/diffy/releases/download/v#{version}/Diffy-#{version}.zip"
   name "Diffy"
